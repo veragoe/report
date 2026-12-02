@@ -91,8 +91,8 @@ buffers <- data.frame(
 
 kable(buffers, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1, width = "4.8cm") %>%
-  column_spec(2, width = "10.8cm")
+  column_spec(1, width = "4.82cm") %>%
+  column_spec(2, width = "10.84cm")
 ```
 
 ### Reagents
@@ -106,9 +106,9 @@ reagents <- data.frame(
 
 kable(reagents, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1, width = "7.3cm") %>%
-  column_spec(2, width = "3.33cm") %>%
-  column_spec(3, width = "4.58cm")
+  column_spec(1, width = "7.31cm") %>%
+  column_spec(2, width = "3.34cm") %>%
+  column_spec(3, width = "4.59cm")
 ```
 
 ### Equipment and consumables
@@ -122,9 +122,9 @@ devices <- data.frame(
 
 kable(devices, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1, width = "7.3cm") %>%
-  column_spec(2, width = "3.33cm") %>%
-  column_spec(3, width = "4.58cm")
+  column_spec(1, width = "7.31cm") %>%
+  column_spec(2, width = "3.34cm") %>%
+  column_spec(3, width = "4.59cm")
 ```
 
 ### Antibodies 
@@ -142,7 +142,7 @@ kable(P_antibodies, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
   column_spec(1, width = "3.28cm") %>%
   column_spec(2:4, width = "2.88cm") %>%
-  column_spec(5, width = "2.48cm")
+  column_spec(5, width = "2.47cm")
 
 ```
 
@@ -156,8 +156,8 @@ medaka <- data.frame(
 
 kable(medaka, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1, width = "5cm") %>%
-  column_spec(2, width = "10.6cm")
+  column_spec(1, width = "5.02cm") %>%
+  column_spec(2, width = "10.64cm")
 ```
 **Cell lines**
 ```{r cells-table}
@@ -169,8 +169,8 @@ cells <- data.frame(
 
 kable(cells, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1:2, width = "2.4cm") %>%
-  column_spec(3, width = "10.6cm")
+  column_spec(1:2, width = "2.37cm") %>%
+  column_spec(3, width = "10.5cm")
 ```
 
 
