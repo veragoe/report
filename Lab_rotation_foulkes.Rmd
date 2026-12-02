@@ -169,8 +169,8 @@ cells <- data.frame(
 
 kable(cells, booktabs = TRUE) %>%
   kable_styling(full_width = TRUE) %>%
-  column_spec(1:2, width = "2.37cm") %>%
-  column_spec(3, width = "10.5cm")
+  column_spec(1:2, width = "2.27cm") %>%
+  column_spec(3, width = "10.6cm")
 ```
 
 
