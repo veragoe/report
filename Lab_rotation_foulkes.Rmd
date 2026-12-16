@@ -64,8 +64,8 @@ library(kableExtra)
 
 # Results
 
-```{r western-blot, out.width="60%", fig.align="center", fig.pos="H", fig.cap=wb_legend, fig.scap="Western blot of Cox1 Exp1"}
-wb_legend <- "\\textbf{The anti-Cox1 antibody is suitable for Western blot in medaka.}
+```{r western-blot-1, out.width="60%", fig.align="center", fig.pos="H", fig.cap=wb_legend, fig.scap="Western blot of Cox1 Exp1"}
+wb_legend <- "\\textbf{The anti-Cox1 antibody is suitable for Western blot analysis of medaka samples.}
 Western blots of fin lysates from iCab and CPD KO medaka (n = 3 each), probed with
 anti-actin (upper panel) and anti-Cox1 (lower panel) antibodies. Molecular weight
 markers are indicated on the left. Actin, serving as loading control, shows bands of
@@ -81,11 +81,16 @@ knitr::include_graphics("figures/Western Blot 19_11_2026 Actin Cox1.png")
 -   company confirms lower band in mouse wb
 -   protein size in medaka around 57
 
-```{r western-blot, out.width="60%", fig.align="center", fig.pos="H", fig.cap=wb_legend, fig.scap="Western blot of Cox1 Exp2"}
-wb_legend <- "\\textbf{Cox1 levels are elevated in the CPD KO mutant.}
-Western blots of larvae whole-body and adult fin lysates from iCab and CPD KO medaka (n = 2 each), probed with anti-vinculin (upper panel) and anti-Cox1 (lower panel) antibodies. Molecular weight
-markers are indicated on the left. Vinculin, serving as loading control, shows bands of
-comparable intensity in all samples. In WT larvae (lanes 5 and 6), the band is only detectable upon longer exposure (Supplementary Fig. SX). Sample input: 10 µl."
+```{r western-blot-2, out.width="60%", fig.align="center", fig.pos="H", fig.cap=wb_legend, fig.scap="Western blot of Cox1 Exp2"}
+wb_legend <- "\\textbf{Cox1 levels appear elevated in CPD KO medaka.}
+Western blots of adult fin lysates and whole-body larval lysates from iCab and CPD KO
+medaka (n = 2 each), probed with anti-vinculin (upper panel) and anti-Cox1 (lower panel)
+antibodies. Molecular weight markers are indicated on the left. Vinculin, serving as
+loading control, shows bands of comparable intensity at approximately 125 kDa in all
+samples. The anti-Cox1 antibody detects a band at approximately 37 kDa, which is only
+detectable upon longer exposure in iCab larvae (lanes 5 and 6; Supplementary Fig. SX).
+In both fins and larvae, CPD KO samples show stronger Cox1 bands than iCab samples.
+Sample input: 10 µl."
 
 knitr::include_graphics("figures/Western Blot 27_11_2026 Vinculin Cox1.png")
 ```
@@ -113,9 +118,9 @@ kable(buffers, booktabs = TRUE) %>%
 
 ```{r reagents-table}
 reagents <- data.frame(
-  Name = c("Clarity Western ECL Substrate, 500 ml", "Color Prestained Protein Standard, Broad Range (10-250 kDa)", "Gibco™ DMEM (1x), high glucose, pyruvate", "Penicillin-Streptomycin (10.000 U/ml)", "Gibco™ Fetal Bovine Serum, Value", "Gibco™ DPBS, no calcium, no magnesium", "Gibco™ Trypsin-EDTA (0.05%), phenol red", "Dimethyl sulphoxide (DMSO)", "Gibco™ Gentamicin (50 mg/ml)"),
-  'Article number' = c("1705061", "P7719SVIAL", "41966029", "15140122", "A5256701", "14190094", "25300054", "A994.2", "15750037"),
-  Company = c("Bio-Rad Laboratories, Inc.", "New England Biolabs", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Carl Roth GmbH + Co. KG", "Thermo Fisher Scientific Inc."),
+  Name = c("Clarity Western ECL Substrate, 500 ml", "Color Prestained Protein Standard, Broad Range (10-250 kDa)", "Gibco™ DMEM (1x), high glucose, pyruvate", "Penicillin-Streptomycin (10.000 U/ml)", "Gibco™ Fetal Bovine Serum, Value", "Gibco™ DPBS, no calcium, no magnesium", "Gibco™ Trypsin-EDTA (0.05%), phenol red", "Dimethyl sulphoxide (DMSO)", "Gibco™ Gentamicin (50 mg/ml)", "UranyLess EM Stain, 30 ml", "Propylene oxide", "Glycid ether 100", "Dodecenylsuccinic anhydride (EPON hardener DDSA)", "Methylnadic anhydride (EPON hardener MNA)", "Tris(dimethylaminomethyl)phenol (EPON accelerator DMP-30)"),
+  'Article number' = c("1705061", "P7719SVIAL", "41966029", "15140122", "A5256701", "14190094", "25300054", "A994.2", "15750037", "11000E-30", "33715", "21045", "20755", "29452", "36975"),
+  Company = c("Bio-Rad Laboratories, Inc.", "New England Biolabs", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Thermo Fisher Scientific Inc.", "Carl Roth GmbH + Co. KG", "Thermo Fisher Scientific Inc.", "Delta Microscopies", "SERVA Electrophoresis GmbH", "SERVA Electrophoresis GmbH", "SERVA Electrophoresis GmbH", "SERVA Electrophoresis GmbH", "SERVA Electrophoresis GmbH"),
   check.names = FALSE
 )
 
